@@ -1,8 +1,12 @@
 services:
   bentopdf:
-    # simple mode - bentopdf/bentopdf-simple:latest
-    # default mode - bentopdf/bentopdf:latest
-    image: bentopdf/bentopdf-simple:latest
+    # GitHub Container Registry (Recommended)
+    # Self-Hosted build - ghcr.io/alam00000/bentopdf-simple:latest
+    # Commercial build  - ghcr.io/alam00000/bentopdf:latest
+    # Docker Hub (Alternative)
+    # Self-Hosted build - bentopdfteam/bentopdf-simple:latest
+    # Commercial build  - bentopdfteam/bentopdf:latest
+    image: ghcr.io/alam00000/bentopdf-simple:latest
     container_name: bentopdf
     restart: unless-stopped
     ports:
